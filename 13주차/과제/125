@@ -1,0 +1,11 @@
+a=input('휴대전화 번호 입력:')
+b=a.split('-')[0]
+if b=='011':
+    c='SKT'
+elif b=='016':
+    c='KT'
+elif b=='019':
+    c='LGU'
+else:
+    c='알수없음'
+print(f'당신은 {c} 사용자 입니다.')
